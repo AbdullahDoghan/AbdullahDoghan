@@ -6,7 +6,7 @@ Building and maintaining large-scale business applications with a focus on backe
 
 ### Tech Stack
 
-`C#` `ASP.NET Core` `SQL Server` `Entity Framework` `Angular` `Flutter` `REST APIs` `SignalR`
+`C#` `ASP.NET Core` `SQL Server` `Entity Framework` `Angular` `Flutter` `REST APIs`
 
 ### Areas of Focus
 
